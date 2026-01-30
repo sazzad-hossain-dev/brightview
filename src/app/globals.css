@@ -1,26 +1,25 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-primary: #3050a7;
+  --color-primary-light: #5bacf5;
+  --color-secondary-text: #7a7a7a;
+
+  --font-montserrat: var(--font-montserrat);
+  --font-roboto: var(--font-roboto);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.container-box {
+  @apply max-w-[1140px] mx-auto px-2 sm:px-4 md:px-6 lg:px-8 xl:px-0 w-full;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.contact-input-field {
+  @apply lg:py-5 py-2.5 lg:px-5.5 px-3 lg:border-2 text-sm lg:text-base border-primary-light outline-none rounded-[30px] text-black placeholder:text-secondary-text font-montserrat font-medium border;
+}
+.contact-textarea-field {
+  @apply py-2.5 px-5.5 lg:border-2 border text-sm outline-none border-primary-light rounded-[30px] text-black placeholder:text-secondary-text font-montserrat font-medium lg:text-base;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.whyus-card-shadow {
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
 }
